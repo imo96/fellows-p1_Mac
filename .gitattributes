@@ -1,0 +1,2 @@
+# sh must keep LF line endings (CRLF breaks bash on Mac)
+*.sh text eol=lf
